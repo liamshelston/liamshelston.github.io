@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Liam Shelston — Computer Science student and software developer in Toronto.">
+<meta name="theme-color" content="#10151c">
+<title>Liam Shelston | Software Developer</title>
+<style>
+:root{--bg:#10151c;--panel:#19232e;--text:#edf2f7;--muted:#a5b1bf;--line:#ffffff20;--accent:#b8f36b;--max:1050px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;background:#10151cdd;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:2}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:-.06em}.brand b{color:var(--accent)}.links{display:flex;gap:22px;color:var(--muted);font-size:.9rem}
+.hero{padding:112px 0 88px}.eyebrow{color:var(--accent);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(3.2rem,8vw,6.5rem);line-height:.98;letter-spacing:-.075em;margin:20px 0 24px}h1 span{color:var(--muted)}
+.lead{max-width:660px;color:var(--muted);font-size:1.12rem}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:7px;font-weight:700;font-size:.9rem}.btn.primary{background:var(--accent);color:#12180d;border-color:var(--accent)}
+.meta{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-top:38px}.meta span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);border-radius:50%;margin:0 9px 1px 0}
+section{padding:72px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.055em;margin:8px 0 0}.note{max-width:360px;color:var(--muted);font-size:.9rem}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:30px}.copy{color:var(--muted)}.copy strong{color:var(--text)}.card,.project{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:23px}.card h3,.project h3{margin:0 0 10px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:.8rem;color:#d4deea;border:1px solid var(--line);border-radius:5px;padding:4px 9px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project{min-height:235px;display:flex;flex-direction:column}.tag{color:var(--accent);font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.project h3{font-size:1.4rem;margin:18px 0 7px}.project p,.muted{color:var(--muted);font-size:.92rem}.project .chips{margin-top:auto}
+.timeline{display:grid;gap:12px}.row{display:grid;grid-template-columns:1fr auto;gap:8px 20px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:19px 22px}.row h3{font-size:1rem;margin:0}.row .date{color:var(--accent);font-size:.82rem}.row p{grid-column:1/-1;color:var(--muted);font-size:.9rem;margin:0}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:15px}.contact{padding:34px;border:1px solid #b8f36b55;border-radius:12px;background:linear-gradient(130deg,#b8f36b12,#8fd8ff08)}.contact p{color:var(--muted);max-width:580px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.82rem}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:700px){.hero{padding:78px 0 65px}.grid2,.projects,.edu{grid-template-columns:1fr}.head{display:block}.note{margin-top:12px}.row{grid-template-columns:1fr}.row .date{grid-row:2}.row p{grid-column:auto}}
+@media(max-width:430px){.wrap{width:calc(100% - 30px)}.links{gap:12px;font-size:.78rem}.links a:nth-child(2){display:none}h1{font-size:3.3rem}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">LIAM<b>.</b></a><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
+<main id="home">
+<div class="wrap hero">
+<div class="eyebrow">Computer Science · Toronto, Canada</div>
+<h1>Building things.<br><span>Figuring out how they work.</span></h1>
+<p class="lead">I'm Liam, a Computer Science student at Toronto Metropolitan University interested in software development, computer systems, and solving practical problems through code.</p>
+<div class="buttons"><a class="btn primary" href="#projects">Explore my work ↓</a><a class="btn" href="mailto:liam@shelston.com">Get in touch ↗</a></div>
+<div class="meta"><span>Python · Java · C · Lisp</span><span>Expected graduation 2029</span></div>
+</div>
+<section id="about"><div class="wrap"><div class="head"><div><div class="eyebrow">01 / About</div><h2>A curious problem-solver.</h2></div><p class="note">Interested in the details behind software — from network communication to the systems running underneath it.</p></div>
+<div class="grid2"><div class="copy"><p>I'm pursuing a <strong>Bachelor of Science in Computer Science at Toronto Metropolitan University</strong>. I enjoy learning how software works, building projects from the ground up, and working through the technical challenges that come with making things function reliably.</p><p>My experience includes developing networked applications, implementing game mechanics, debugging software, and working with Linux and Git. Outside programming, I enjoy working on motorcycles and exploring music.</p></div>
+<div class="card"><h3>Technical toolkit</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">Lisp</span><span class="chip">Bash</span><span class="chip">Git & GitHub</span><span class="chip">Linux</span><span class="chip">CMake</span><span class="chip">TCP Sockets</span><span class="chip">OOP</span><span class="chip">Debugging</span><span class="chip">Computer Organization</span></div></div></div></div></section>
+<section id="projects"><div class="wrap"><div class="head"><div><div class="eyebrow">02 / Selected work</div><h2>Things I've built.</h2></div><p class="note">Personal projects exploring programming, networking, and interactive software.</p></div>
+<div class="projects"><article class="project"><div class="tag">Featured project · 01</div><h3>PyVersus</h3><p>A real-time LAN multiplayer tag game built with Python and Pygame. Implemented TCP socket communication to transmit serialized player and game-state data between computers, alongside gameplay mechanics, collision detection, and player movement.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pygame</span><span class="chip">TCP</span><span class="chip">Networking</span><span class="chip">Git</span></div></article>
+<article class="project"><div class="tag">Game development · 02</div><h3>Rust / SDL Pong</h3><p>A Pong game developed in Rust using SDL, implementing player controls and core gameplay mechanics while gaining experience with a multimedia library.</p><div class="chips"><span class="chip">Rust</span><span class="chip">SDL</span><span class="chip">Game Logic</span></div></article></div></div></section>
+<section id="experience"><div class="wrap"><div class="head"><div><div class="eyebrow">03 / Experience</div><h2>Learning by doing.</h2></div></div><div class="timeline">
+<article class="row"><div><h3>PC Building & Technical Support</h3><div class="muted">Independent · Toronto, ON</div></div><div class="date">Hands-on experience</div><p>Built, upgraded, and configured custom PCs, evaluating component compatibility and system requirements. Diagnosed hardware and software issues through systematic troubleshooting.</p></article>
+<article class="row"><div><h3>Summer Camp Counsellor</h3><div class="muted">YMCA · Toronto, ON</div></div><div class="date">Summers 2024–2026</div><p>Facilitated activities for children aged 5–12, collaborating with colleagues and demonstrating communication, adaptability, and conflict-resolution skills.</p></article>
+<article class="row"><div><h3>Computer Science Club Leader</h3><div class="muted">Malvern Collegiate Institute</div></div><div class="date">2024–2025</div><p>Introduced Unity and C# scripting concepts and guided club members through game development and debugging as they created their own platformer games.</p></article>
+</div></div></section>
+<section id="education"><div class="wrap"><div class="head"><div><div class="eyebrow">04 / Education</div><h2>Currently learning.</h2></div></div><div class="edu">
+<div class="card"><h3>Toronto Metropolitan University</h3><div class="muted">BSc · Computer Science</div><p class="muted">Expected graduation: 2029<br>Coursework: Programming, Computer Organization II, Discrete Mathematics.</p></div>
+<div class="card"><h3>Malvern Collegiate Institute</h3><div class="muted">Ontario Secondary School Diploma · 2025</div><p class="muted">Honour Roll · Extended French Certificate</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div class="eyebrow">05 / Contact</div><h2>Let's connect.</h2><p>Interested in software, technology, or collaborating on a project? I'd be happy to hear from you.</p><div class="buttons"><a class="btn primary" href="mailto:liam@shelston.com">liam@shelston.com ↗</a><a class="btn" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Liam Shelston</span><span>Built with HTML & CSS.</span></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
